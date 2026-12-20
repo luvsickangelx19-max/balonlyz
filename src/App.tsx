@@ -23,10 +23,11 @@ const photos = [
   'https://images.pexels.com/photos/17330085/pexels-photo-17330085.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   'https://images.pexels.com/photos/37853897/pexels-photo-37853897.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
   'https://images.pexels.com/photos/7910901/pexels-photo-7910901.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
+  'https://images.pexels.com/photos/32002568/pexels-photo-32002568.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
 ];
 
 type Kategori = 'Semua' | 'Ulang Tahun' | 'Wisuda' | 'Romantis' | 'Bayi' | 'Perayaan';
-type Produk = { id: number; nama: string; kategori: Kategori; harga: number; gambar: string; deskripsi: string; badge?: string; warna: string[] };
+type Produk = { id: number; nama: string; kategori: Kategori; harga: number; gambar: string; deskripsi: string; badge?: string; warna: string[]; namaAsli: string };
 type ItemKeranjang = Produk & { jumlah: number };
 
 const daftarKategori: { nama: Kategori; label: string }[] = [
@@ -39,19 +40,20 @@ const daftarKategori: { nama: Kategori; label: string }[] = [
 ];
 
 const produkList: Produk[] = [
-  { id: 1, nama: 'Bucket Ulang Tahun Manis', kategori: 'Ulang Tahun', harga: 285000, gambar: photos[0], deskripsi: 'Balon pastel, bunga segar, dan kejutan kecil dalam satu bucket.', badge: 'Terlaris', warna: ['Pink lembut', 'Kuning mentega', 'Putih'] },
-  { id: 2, nama: 'Bucket Ulang Tahun Pink', kategori: 'Ulang Tahun', harga: 245000, gambar: photos[1], deskripsi: 'Susunan balon pink untuk orang spesial di hari spesialnya.', warna: ['Pink', 'Lila', 'Peach'] },
-  { id: 3, nama: 'Bucket Wisuda', kategori: 'Wisuda', harga: 310000, gambar: photos[2], deskripsi: 'Rayakan kelulusan dengan bucket balon yang berkesan.', badge: 'Baru', warna: ['Lila', 'Biru', 'Putih'] },
-  { id: 4, nama: 'Bucket Bayi Perempuan', kategori: 'Bayi', harga: 275000, gambar: photos[3], deskripsi: 'Balon lembut untuk menyambut buah hati baru.', warna: ['Pink lembut', 'Krim', 'Sage'] },
-  { id: 5, nama: 'Bucket Balon Romantis', kategori: 'Romantis', harga: 325000, gambar: photos[4], deskripsi: 'Kejutan manis dengan balon dan bunga untuk orang tersayang.', badge: 'Untuk Dia', warna: ['Merah', 'Pink', 'Putih'] },
-  { id: 6, nama: 'Bucket Anniversary', kategori: 'Romantis', harga: 350000, gambar: photos[0], deskripsi: 'Peringatkan hari spesial kalian dengan bucket balon yang romantis.', warna: ['Pink', 'Putih', 'Merah'] },
-  { id: 7, nama: 'Bucket Selamat', kategori: 'Perayaan', harga: 295000, gambar: photos[2], deskripsi: 'Ucapkan selamat dengan balon ceria dan penuh warna.', badge: 'Baru', warna: ['Kuning', 'Biru', 'Putih'] },
-  { id: 8, nama: 'Bucket Cepat Sembuh', kategori: 'Perayaan', harga: 265000, gambar: photos[3], deskripsi: 'Balon ceria untuk membuat hari pemulihan jadi lebih hangat.', warna: ['Lavender', 'Kuning', 'Putih'] },
+  { id: 1, nama: 'Bucket Ulang Tahun Manis', namaAsli: 'Sweet Birthday Bucket', kategori: 'Ulang Tahun', harga: 285000, gambar: photos[0], deskripsi: 'Balon pastel, bunga segar, dan kejutan kecil dalam satu bucket.', badge: 'Terlaris', warna: ['Pink lembut', 'Kuning mentega', 'Putih'] },
+  { id: 2, nama: 'Bucket Ulang Tahun Pink', namaAsli: 'Pink Birthday Bucket', kategori: 'Ulang Tahun', harga: 245000, gambar: photos[1], deskripsi: 'Susunan balon pink untuk orang spesial di hari spesialnya.', warna: ['Pink', 'Lila', 'Peach'] },
+  { id: 3, nama: 'Bucket Wisuda', namaAsli: 'Graduation Bucket', kategori: 'Wisuda', harga: 310000, gambar: photos[2], deskripsi: 'Rayakan kelulusan dengan bucket balon yang berkesan.', badge: 'Baru', warna: ['Lila', 'Biru', 'Putih'] },
+  { id: 4, nama: 'Bucket Bayi Perempuan', namaAsli: 'Baby Girl Bucket', kategori: 'Bayi', harga: 275000, gambar: photos[3], deskripsi: 'Balon lembut untuk menyambut buah hati baru.', warna: ['Pink lembut', 'Krim', 'Sage'] },
+  { id: 5, nama: 'Bucket Balon Romantis', namaAsli: 'Romantic Balloon Bucket', kategori: 'Romantis', harga: 325000, gambar: photos[4], deskripsi: 'Kejutan manis dengan balon dan bunga untuk orang tersayang.', badge: 'Untuk Dia', warna: ['Merah', 'Pink', 'Putih'] },
+  { id: 6, nama: 'Bucket Anniversary', namaAsli: 'Anniversary Bucket', kategori: 'Romantis', harga: 350000, gambar: photos[0], deskripsi: 'Peringatkan hari spesial kalian dengan bucket balon yang romantis.', warna: ['Pink', 'Putih', 'Merah'] },
+  { id: 7, nama: 'Bucket Selamat', namaAsli: 'Congratulations Bucket', kategori: 'Perayaan', harga: 295000, gambar: photos[2], deskripsi: 'Ucapkan selamat dengan balon ceria dan penuh warna.', badge: 'Baru', warna: ['Kuning', 'Biru', 'Putih'] },
+  { id: 8, nama: 'Bucket Cepat Sembuh', namaAsli: 'Get Well Soon Bucket', kategori: 'Perayaan', harga: 265000, gambar: photos[3], deskripsi: 'Balon ceria untuk membuat hari pemulihan jadi lebih hangat.', warna: ['Lavender', 'Kuning', 'Putih'] },
+  { id: 9, nama: 'Dekorasi Ranjang Bayi', namaAsli: 'Hospital Bed Decoration For Baby', kategori: 'Bayi', harga: 385000, gambar: photos[5], deskripsi: 'Dekorasi ranjang rumah sakit yang manis untuk menyambut si kecil.', badge: 'Baru', warna: ['Pink lembut', 'Biru langit', 'Putih'] },
 ];
 
 const formatHarga = (harga: number) => `Rp ${harga.toLocaleString('id-ID')}`;
 const urlWa = (pesan: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(pesan)}`;
-const pesanDefault = (produk: Produk, jumlah = 1) => `Halo kak, saya mau pesan Balloon Bucket dari Balonlyz\n\nProduk: ${produk.nama}\nHarga: ${formatHarga(produk.harga)}\nJumlah: ${jumlah}\nWarna: \nTulisan: \nCatatan: \n\nMohon info ketersediaan dan total pesanannya ya kak. Terima kasih`;
+const pesanDefault = (produk: Produk, jumlah = 1) => `Halo kak, saya mau pesan Balloon Bucket dari Balonlyz\n\nProduk: ${produk.namaAsli || produk.nama}\nHarga: ${formatHarga(produk.harga)}\nJumlah: ${jumlah}\nWarna: \nTulisan: \nCatatan: \n\nMohon info ketersediaan dan total pesanannya ya kak. Terima kasih`;
 
 function App() {
   const [kategoriTerpilih, setKategoriTerpilih] = useState<Kategori>('Semua');
