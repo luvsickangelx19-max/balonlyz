@@ -48,7 +48,7 @@ const produkList: Produk[] = [
   { id: 6, nama: 'Bucket Anniversary', namaAsli: 'Anniversary Bucket', kategori: 'Romantis', harga: 350000, gambar: photos[0], deskripsi: 'Peringatkan hari spesial kalian dengan bucket balon yang romantis.', warna: ['Pink', 'Putih', 'Merah'] },
   { id: 7, nama: 'Bucket Selamat', namaAsli: 'Congratulations Bucket', kategori: 'Perayaan', harga: 295000, gambar: photos[2], deskripsi: 'Ucapkan selamat dengan balon ceria dan penuh warna.', badge: 'Baru', warna: ['Kuning', 'Biru', 'Putih'] },
   { id: 8, nama: 'Bucket Cepat Sembuh', namaAsli: 'Get Well Soon Bucket', kategori: 'Perayaan', harga: 265000, gambar: photos[3], deskripsi: 'Balon ceria untuk membuat hari pemulihan jadi lebih hangat.', warna: ['Lavender', 'Kuning', 'Putih'] },
-  { id: 9, nama: 'Dekorasi Ranjang Bayi', namaAsli: 'Hospital Bed Decoration For Baby', kategori: 'Bayi', harga: 385000, gambar: photos[5], deskripsi: 'Dekorasi ranjang rumah sakit yang manis untuk menyambut si kecil.', badge: 'Baru', warna: ['Pink lembut', 'Biru langit', 'Putih'] },
+  { id: 9, nama: 'Dekorasi Ranjang Bayi', namaAsli: 'Hospital Bed Decoration For Baby', kategori: 'Bayi', harga: 385000, gambar: 'https://images.pexels.com/photos/32794991/pexels-photo-32794991.jpeg?auto=compress&cs=tinysrgb&h=650&w=940', deskripsi: 'Dekorasi ranjang rumah sakit yang manis untuk menyambut si kecil.', badge: 'Baru', warna: ['Pink lembut', 'Biru langit', 'Putih'] },
 ];
 
 const formatHarga = (harga: number) => `Rp ${harga.toLocaleString('id-ID')}`;
